@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Fluids Mechanical Disection
+title: What's Sub? Autonomous Underwater Vehcle Dynamics and Control
 fontsize: 10.5 pt
 geometry: margin=0.7 in
 papersize: letter
