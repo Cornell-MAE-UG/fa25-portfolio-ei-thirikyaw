@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Fluids Mechanical Disection
+title: Fluids Disection
 fontsize: 10.5 pt
 geometry: margin=0.7 in
 papersize: letter
