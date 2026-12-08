@@ -10,12 +10,9 @@ image: /assets/images/spaceship-design.jpg
 
 ## Project Overview
 
-**Course:** MAE 3260 – System Dynamics and Control
+**Course:** MAE 3260 – System Dynamics
 
-**Institution:** Cornell University
-
-**Team Members:** Ei Thiri Kyaw, Badia Syed, Suri Skomra,
-Nayana Zachariah, and Catherine Seo.
+**Team Members:** Ei Thiri Kyaw, Badia Syed, Suri Skomra, Nayana Zachariah, and Catherine Seo.
 
 This project investigates the dynamics and control of a
 six-degree-of-freedom autonomous underwater vehicle (AUV),
